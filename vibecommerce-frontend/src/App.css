@@ -1,0 +1,278 @@
+/* ===============================
+   Global Styles
+=============================== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+}
+
+/* ===============================
+   Navbar Styles
+=============================== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    background-color: #333;
+    color: white;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+}
+
+/* ===============================
+   ProductCard Styles (FIXED)
+=============================== */
+.product-card {
+    border: 1px solid #e5e7eb;
+    padding: 16px;
+    margin: 12px;
+    border-radius: 12px;
+    text-align: center;
+    background-color: #fff;
+    width: 220px;               /* enough room for the image */
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    transition: transform 0.2s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+}
+
+/* Image – fills the card width, keeps aspect ratio */
+.product-image {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    background-color: #f3f4f6;
+}
+
+/* Placeholder when imageUrl is missing or fails */
+.product-image-placeholder {
+    width: 100%;
+    height: 150px;
+    background-color: #f3f4f6;
+    border: 2px dashed #d1d5db;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #6b7280;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+/* Text */
+.product-card h2 {
+    font-size: 18px;
+    margin: 8px 0 4px 0;
+    line-height: 1.2;
+}
+
+.product-card p {
+    margin: 4px 0;
+    font-size: 14px;
+    color: #555;
+}
+
+/* Button */
+.product-card button {
+    margin-top: 12px;
+    padding: 6px 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.2s;
+}
+
+.product-card button:hover {
+    background-color: #0056b3;
+}
+
+/* ===============================
+   CartItemCard Styles
+=============================== */
+.cart-item-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    background-color: #fff;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.cart-item-card button {
+    padding: 5px 10px;
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.cart-item-card button:hover {
+    background-color: darkred;
+}
+
+/* ===============================
+   Home Page Grid Styles
+=============================== */
+.home-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;   /* centre cards */
+    padding: 20px;
+    gap: 12px;
+}
+
+/* ===============================
+   Cart Page Form Styles
+=============================== */
+.cart-form input {
+    padding: 5px 10px;
+    margin-right: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.cart-form button {
+    padding: 5px 15px;
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.cart-form button:hover {
+    background-color: darkgreen;
+}
+
+/* ===============================
+   Cart Page Responsive (your newer layout)
+=============================== */
+.cart-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.cart-items {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.qty-btn {
+    width: 32px;
+    height: 32px;
+    border: 1px solid #ccc;
+    background: #f9f9f9;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.qty-btn:hover {
+    background: #eee;
+}
+
+.qty-number {
+    min-width: 24px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.cart-summary {
+    background: #f8fafc;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+}
+
+.total-amount {
+    display: flex;
+    justify-content: space-between;
+    font-size: 18px;
+    margin-bottom: 16px;
+}
+
+.checkout-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.input-field {
+    flex: 1;
+    min-width: 200px;
+    padding: 10px 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.checkout-btn {
+    background: #10b981;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    min-width: 120px;
+}
+
+.checkout-btn:hover {
+    background: #059669;
+}
+
+/* ===============================
+   Responsive
+=============================== */
+@media (max-width: 640px) {
+    .cart-item-card {
+        flex-direction: column;
+        text-align: center;
+    }
+    .checkout-form {
+        flex-direction: column;
+    }
+    .input-field {
+        min-width: 100%;
+    }
+    .product-card {
+        width: 100%;
+        max-width: 300px;
+    }
+}
